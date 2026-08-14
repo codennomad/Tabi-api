@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+coverage/
+
+# Environment (keep the example, ignore real values — contains JWT_SECRET & DB creds)
+.env
+.env.*
+!.env.example
+
+# Local PostgreSQL dev cluster — holds user emails & password hashes, NEVER commit
+pgdata-dev/
+
+# Photo blob storage (user-uploaded content, kept out of git)
+photos-data/
+uploads/
+
+# Logs
+*.log
+
+# Python (kept for parity with the fleet's shared ignore)
+__pycache__/
+.venv/
+venv/
+
+# OS / editor cruft
+.DS_Store
+*.local
+.vscode/
+.idea/
